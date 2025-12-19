@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Password Manager</title></head>
+<body>
+<h1>Stored Passwords</h1>
+<table border="1">
+<tr><th>Website</th><th>Username</th><th>Password</th></tr>
+{% for site, user, pwd in passwords %}
+<tr>
+<td>{{ site }}</td>
+<td>{{ user }}</td>
+<td>{{ pwd }}</td>
+</tr>
+{% endfor %}
+</table>
+<br>
+<a href="/add">Add New Password</a>
+</body>
+</html>
