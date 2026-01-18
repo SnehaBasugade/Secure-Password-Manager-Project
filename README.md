@@ -24,9 +24,8 @@ A secure web-based password manager built using Python and Flask to safely store
 
 The application displays stored credentials in a structured table format with an option to add new passwords.
 
-
-
-
+⭐ Support
 
 If you find this project useful, consider giving it a ⭐ on GitHub!
+
 
