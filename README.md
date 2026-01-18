@@ -29,3 +29,4 @@ The application displays stored credentials in a structured table format with an
 If you find this project useful, consider giving it a ⭐ on GitHub!
 
 
+
